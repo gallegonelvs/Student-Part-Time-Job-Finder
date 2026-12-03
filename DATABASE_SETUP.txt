@@ -1,0 +1,28 @@
+=== DATABASE SETUP INSTRUCTIONS ===
+
+Database Name: student_job_finder
+Username: root
+Password: (leave blank / none)
+
+=== STEP 1: Create Database ===
+1. Open XAMPP Control Panel
+2. Start Apache and MySQL
+3. Click "Admin" next to MySQL — opens phpMyAdmin
+4. Click "New" on the left sidebar
+5. Name: student_job_finder → click "Create"
+
+=== STEP 2: Run This SQL Query ===
+Go to the "SQL" tab → copy and paste the code below → click "Go"
+
+CREATE TABLE jobs (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    title VARCHAR(255) NOT NULL,
+    description TEXT NOT NULL,
+    location VARCHAR(255) NOT NULL,
+    pay_rate DECIMAL(10,2) NOT NULL,
+    schedule VARCHAR(100) NOT NULL,
+    contact_number VARCHAR(50) NOT NULL,
+    email VARCHAR(255) NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+);
